@@ -1,0 +1,16 @@
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10$ cd q1
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$ ./analyze.sh
+Error: Provide exactly one argument.
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$ ./analyze.sh test.txt
+Error: Path does not exist.
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$ ./analyze.sh example_folder/
+Number of total files and number of txt files:
+Total files: 3
+.txt files: 2
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$ ./analyze.sh example_file.txt
+Number of lines, words or characters:
+ 3 14 66 example_file.txt
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$ ./analyze.sh example_folder/1.txt
+Number of lines, words or characters:
+ 1  6 24 example_folder/1.txt
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q1$

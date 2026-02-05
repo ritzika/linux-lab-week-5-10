@@ -1,0 +1,10 @@
+R1,akash,30,50,80
+R2,sachin,40,60,70
+R3,raj,50,70,60
+R4,manish,60,20,30
+R5,siddharth,70,10,40
+R6,pranav,80,90,100
+R7,shubham,90,10,20
+R8,sanket,100,40,50
+R9,vivek,98,37,45
+R10,siddharth,89,78,67

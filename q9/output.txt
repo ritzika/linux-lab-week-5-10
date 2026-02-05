@@ -1,0 +1,10 @@
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q9$ gcc no_zombie.c
+smart-rabbit@grassland:~/Desktop/linux_lab_week-5-10/q9$ ./a.out
+Parent PID: 10662
+Child 1 created with PID: 10663
+Child 2 created with PID: 10664
+Child 3 created with PID: 10665
+Parent cleaned up child with PID: 10663
+Parent cleaned up child with PID: 10664
+Parent cleaned up child with PID: 10665
+No Zombie, child processes cleaned.

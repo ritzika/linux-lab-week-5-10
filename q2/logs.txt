@@ -1,0 +1,10 @@
+2025-01-12 10:15:22 INFO System started
+2025-01-12 10:16:22 INFO System started
+2025-01-12 10:17:22 INFO System started
+2025-01-12 10:18:01 ERROR Disk not found
+2025-01-12 10:19:01 ERROR Screen not found
+2025-01-12 10:20:01 ERROR Keyboard not found
+2025-01-12 10:21:45 WARNING High memory usage
+2025-01-12 10:22:45 WARNING High cpu usage
+2025-01-12 10:23:10 ERROR Network timeout
+2025-01-12 10:25:10 INFO System is running fine
